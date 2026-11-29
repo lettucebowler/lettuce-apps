@@ -29,7 +29,7 @@
             <span class="mx-auto icon-[mdi--github] size-10 text-swamp-green-500"></span>
             <span class="group-hover:underline">@Lettucebowler</span>
           </a>
-          <a href="/Resume.pdf" target="_blank" class="group flex flex-col justify-between p-4">
+          <a href="/Grant_Montgomery_CV.pdf" target="_blank" class="group flex flex-col justify-between p-4">
             <span class="mx-auto icon-[heroicons--document-text-solid] block size-10 text-antique-brass-500"></span>
             <span class="group-hover:underline">Resume </span>
           </a>

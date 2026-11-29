@@ -29,7 +29,7 @@
         >
           <span class="icon-[mdi--github] size-7 text-swamp-green-500"></span>
         </a>
-        <a href="/Resume.pdf" target="_blank" class="hidden sm:flex sm:items-center" title="Resume">
+        <a href="/Grant_Montgomery_CV.pdf" target="_blank" class="hidden sm:flex sm:items-center" title="Resume">
           <span class="icon-[heroicons--document-text-solid] size-7 text-antique-brass-500"></span>
         </a>
       </NavBar>
