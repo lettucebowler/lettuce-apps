@@ -1,5 +1,12 @@
 year: 2026
 books:
+  - isbn: 9781649374042
+    title: Fourth Wing
+    authors:
+      - Rebecca Yarros
+    published: 2023
+    logDate: 2026-12-03
+    rating: 2
   - isbn: 9781668221594
     title: For We Are Many
     authors:
