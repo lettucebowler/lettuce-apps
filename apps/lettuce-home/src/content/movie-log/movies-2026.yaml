@@ -1,5 +1,27 @@
 year: 2026
 movies:
+  - tmdb: 734265
+    title: Love Hard
+    released: 2021
+    directors:
+      - Hernán Jiménez
+    logDate: 2026-12-05
+    rating: 2
+  - tmdb: 632856
+    title: Spirited
+    released: 2022
+    directors:
+      - Sean Anders
+    logDate: 2026-12-05
+    comment: I made the mistake of watching this while decorating for Christmas so it took 4 hours
+    rating: 4
+  - tmdb: 297608
+    title: The Taking of Deborah Logan
+    released: 2014
+    directors:
+      - Adam Robitel
+    logDate: 2026-12-04
+    rating: 2
   - tmdb: 10719
     title: Elf
     released: 2003
