@@ -4,3 +4,8 @@ books:
     authors:
       - Dennis E. Taylor
     published: 2017
+  - isbn: 9780062059956
+    title: The Selection
+    authors:
+      - Kiera Cass
+    published: 2012
