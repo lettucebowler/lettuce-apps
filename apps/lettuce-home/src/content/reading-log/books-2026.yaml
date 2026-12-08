@@ -1,5 +1,26 @@
 year: 2026
 books:
+  - isbn: 9781974761982
+    title: Dandadan 17
+    authors:
+      - Yukinobu Tatsu
+    published: 2026
+    logDate: 2026-12-06
+    rating: 4
+  - isbn: 9781974757930
+    title: Dandadan 16
+    authors:
+      - Yukinobu Tatsu
+    published: 2025
+    logDate: 2026-12-06
+    rating: 4
+  - isbn: 9781974757923
+    title: Dandadan 15
+    authors:
+      - Yukinobu Tatsu
+    published: 2025
+    logDate: 2026-12-06
+    rating: 4
   - isbn: 9781649374042
     title: Fourth Wing
     authors:
