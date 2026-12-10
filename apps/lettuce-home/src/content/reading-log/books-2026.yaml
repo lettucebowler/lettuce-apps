@@ -1,5 +1,12 @@
 year: 2026
 books:
+  - isbn: 9780062059956
+    title: The Selection
+    authors:
+      - Kiera Cass
+    published: 2012
+    logDate: 2026-12-09
+    rating: 3
   - isbn: 9781974761982
     title: Dandadan 17
     authors:

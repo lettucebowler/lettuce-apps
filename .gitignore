@@ -6,3 +6,4 @@ dist/
 .dev.vars
 build/
 .replica.db*
+apps/lettuce-home/.cloudflare

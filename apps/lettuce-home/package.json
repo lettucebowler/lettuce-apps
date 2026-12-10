@@ -6,14 +6,14 @@
   "scripts": {
     "dev": "vite dev --port 5173",
     "build": "vite build",
-    "preview": "wrangler dev --port 5173",
+    "preview": "cf dev --port 5173",
     "prepare": "pnpm run types && svelte-kit sync || echo ''",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "format": "prettier --write .",
     "lint": "prettier --check . && eslint .",
     "types": "wrangler types",
-    "ship": "wrangler deploy"
+    "ship": "cf deploy --prebuilt"
   },
   "devDependencies": {
     "@content-collections/core": "^0.15.5",
@@ -34,6 +34,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26",
     "bits-ui": "^2.24.0",
+    "cf": "^1.0.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-svelte": "^3.24.1",
