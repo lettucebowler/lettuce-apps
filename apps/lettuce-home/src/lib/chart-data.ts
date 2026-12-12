@@ -1,5 +1,5 @@
 import { parseDate } from '@internationalized/date';
-import { getMoviesInDateRange, getBooksInDateRange } from './collections.server';
+import { getMoviesInDateRange, getBooksInDateRange } from './collections';
 import { dedupe } from './utils';
 
 const months = [

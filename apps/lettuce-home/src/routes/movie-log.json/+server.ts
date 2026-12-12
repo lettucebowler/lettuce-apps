@@ -1,4 +1,4 @@
-import { getMovieLogsDesc } from '#lib/collections.server.js';
+import { getMovieLogsDesc } from '#lib/collections.js';
 
 export async function GET() {
   const movies = getMovieLogsDesc().flatMap((log) => log.movies);

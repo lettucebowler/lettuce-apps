@@ -1,6 +1,6 @@
 import { prerender } from '$app/server';
 
-import * as collections from './collections.server';
+import * as collections from './collections';
 import { DateRange, Integer, PostTag } from './schemas';
 
 export const getProjectsDesc = prerender(() => collections.getProjectsDesc());

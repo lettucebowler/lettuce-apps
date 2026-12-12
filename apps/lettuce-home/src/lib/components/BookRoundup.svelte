@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { getBooksInDateRange } from '#lib/collections.remote.js';
+  import { getBooksInDateRange } from '#lib/collections.js';
   import { parseDate } from '@internationalized/date';
   import MediaGrid from './MediaGrid.svelte';
   import BookCover from './BookCover.svelte';
@@ -13,7 +13,7 @@
   let { start, end }: Props = $props();
   let { startDate, endDate } = $derived({ startDate: parseDate(start), endDate: parseDate(end) });
   let books = $derived(
-    dedupe((await getBooksInDateRange({ start: startDate, end: endDate })).toReversed(), (book) => book.isbn),
+    dedupe(getBooksInDateRange({ start: startDate, end: endDate }).toReversed(), (book) => book.isbn),
   );
 </script>
 

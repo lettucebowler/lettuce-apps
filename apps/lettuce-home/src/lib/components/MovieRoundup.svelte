@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { getMoviesInDateRange } from '#lib/collections.remote.js';
+  import { getMoviesInDateRange } from '#lib/collections.js';
   import { parseDate } from '@internationalized/date';
   import MediaGrid from './MediaGrid.svelte';
   import MoviePoster from './MoviePoster.svelte';
@@ -13,7 +13,7 @@
   let { start, end }: Props = $props();
   let { startDate, endDate } = $derived({ startDate: parseDate(start), endDate: parseDate(end) });
   let movies = $derived(
-    dedupe((await getMoviesInDateRange({ start: startDate, end: endDate })).toReversed(), (movie) => movie.tmdb),
+    dedupe(getMoviesInDateRange({ start: startDate, end: endDate }).toReversed(), (movie) => movie.tmdb),
   );
 </script>
 

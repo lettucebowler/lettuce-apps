@@ -1,4 +1,4 @@
-import { getCurrentlyReading, getReadingLogsDesc } from '#lib/collections.server.js';
+import { getCurrentlyReading, getReadingLogsDesc } from '#lib/collections.js';
 
 export async function GET() {
   const currentlyReading = getCurrentlyReading();
