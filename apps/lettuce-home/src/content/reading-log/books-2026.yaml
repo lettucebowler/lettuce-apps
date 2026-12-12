@@ -1,5 +1,12 @@
 year: 2026
 books:
+  - isbn: 9780062059987
+    title: The Elite
+    authors:
+      - Kiera Cass
+    published: 2013
+    logDate: 2026-12-12
+    rating: 3
   - isbn: 9780062059956
     title: The Selection
     authors:
