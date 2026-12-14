@@ -3,9 +3,21 @@
   import Movie from '#lib/components/Movie.svelte';
   import Post from '#lib/components/Post.svelte';
   import Project from '#lib/components/Project.svelte';
-  import { getHomepageData } from './page.remote';
+  import {
+    getActiveProjects,
+    getCurrentlyReading,
+    getLastReadBook,
+    getLastWatchedMovie,
+    getRecentPosts,
+  } from '#lib/collections.js';
 
-  let data = await getHomepageData();
+  let data = {
+    latestBook: getLastReadBook(),
+    activeProjects: getActiveProjects(),
+    latestMovie: getLastWatchedMovie(),
+    recentPosts: getRecentPosts(4),
+    currentBooks: getCurrentlyReading(),
+  };
 </script>
 
 <svelte:head>

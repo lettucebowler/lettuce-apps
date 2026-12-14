@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { getAllPostTags, getPostsByYear } from '#lib/collections.remote.js';
+  import { getAllPostTags, getPostsByYear } from '#lib/collections.js';
   import Post from '#lib/components/Post.svelte';
-  const [postGroups, tags] = await Promise.all([getPostsByYear(), getAllPostTags()]);
+  const postGroups = getPostsByYear();
+  const tags = getAllPostTags();
 </script>
 
 <svelte:head>

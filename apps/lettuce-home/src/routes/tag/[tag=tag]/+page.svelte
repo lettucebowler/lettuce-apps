@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { getPostsByYear, getPostsByYearWithTag } from '#lib/collections.remote.js';
+  import { getPostsByYear } from '#lib/collections.js';
   import Post from '#lib/components/Post.svelte';
 
   const { params } = $props();
 
-  let postGroups = $derived(params.tag ? await getPostsByYearWithTag(params.tag) : await getPostsByYear());
+  let postGroups = $derived(params.tag ? getPostsByYear(params.tag) : getPostsByYear());
 </script>
 
 <svelte:head>

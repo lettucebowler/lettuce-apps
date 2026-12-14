@@ -5,7 +5,7 @@
   import DateRangePicker from './DateRangePicker.svelte';
   import { page } from '$app/state';
   import { DateRangeFromISODateStrings } from '#lib/schemas.js';
-  import { getBooksDesc, getMoviesDesc } from '#lib/collections.remote.js';
+  import { getBooksDesc, getMoviesDesc } from '#lib/collections.js';
   import MediaGrid from '#lib/components/MediaGrid.svelte';
   import MoviePoster from '#lib/components/MoviePoster.svelte';
   import BookCover from '#lib/components/BookCover.svelte';
@@ -38,8 +38,8 @@
     return v.parse(DateRangeFromISODateStrings, input);
   });
 
-  const books = await getBooksDesc();
-  const movies = await getMoviesDesc();
+  const books = getBooksDesc();
+  const movies = getMoviesDesc();
 
   let filteredBooks = $derived(
     dedupe(

@@ -1,5 +1,21 @@
 year: 2026
 movies:
+  - tmdb: 1195803
+    title: Wicker
+    directors:
+      - Alex Huston Fischer
+      - Eleanor Wilson
+    released: 2026
+    logDate: 2026-12-12
+    rating: 2
+    comment: I hoped it would be funnier
+  - tmdb: 9043
+    title: The Family Stone
+    directors:
+      - Thomas Bezucha
+    released: 2005
+    logDate: 2026-12-11
+    rating: 3
   - tmdb: 734265
     title: Love Hard
     released: 2021

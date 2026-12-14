@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { getProjectsDesc } from '#lib/collections.remote.js';
+  import { getProjectsDesc } from '#lib/collections.js';
   import Project from '#lib/components/Project.svelte';
 
-  const projects = await getProjectsDesc();
+  const projects = getProjectsDesc();
 </script>
 
 <svelte:head>
