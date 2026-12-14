@@ -11,7 +11,7 @@
     "lint": "prettier --ignore-path ../../.gitignore --check . && eslint .",
     "find": "prettier --find-config-path .",
     "prepare": "svelte-kit sync",
-    "ship": "wrangler deploy",
+    "ship": "cf deploy --prebuilt",
     "types": "wrangler types",
     "format": "prettier --write ."
   },
@@ -30,6 +30,7 @@
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
     "autoprefixer": "^10.7.1",
+    "cf": "^1.1.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-svelte": "^3.24.1",
