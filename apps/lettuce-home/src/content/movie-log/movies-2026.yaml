@@ -22,7 +22,7 @@ movies:
     directors:
       - Hernán Jiménez
     logDate: 2026-12-05
-    rating: 2
+    rating: 3
   - tmdb: 632856
     title: Spirited
     released: 2022
