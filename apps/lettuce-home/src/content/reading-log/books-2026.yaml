@@ -1,5 +1,12 @@
 year: 2026
 books:
+  - isbn: 9780062060013
+    title: The One
+    authors:
+      - Kiera Cass
+    published: 2014
+    logDate: 2026-12-14
+    rating: 2
   - isbn: 9780062059987
     title: The Elite
     authors:
