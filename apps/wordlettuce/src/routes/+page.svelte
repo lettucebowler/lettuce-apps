@@ -23,7 +23,7 @@
     LetterStatus,
   } from '#lib/Wordlettuce/schemas.js';
   import MegaModal from './MegaModal.svelte';
-  import { action } from './game.remote';
+  import { action, getGameState } from './game.remote';
   import { sessionQuery } from './auth.remote';
   import { getGameStatus } from '#lib/Wordlettuce/utils.js';
 
@@ -84,10 +84,10 @@
     return items;
   }
 
-  // let game = $derived(await getGameState());
+  let game = $derived(await getGameState());
 
-  let { data } = $props();
-  let game = $derived(data.game);
+  // let { data } = $props();
+  // let game = $derived(data.game);
   let session = $derived(await sessionQuery());
 
   let tileGridEl: HTMLDivElement | null = $state(null);

@@ -12,7 +12,7 @@ const svelteConfig: SvelteConfig = {
   adapter: adapter(),
   experimental: {
     remoteFunctions: true,
-    forkPreloads: false,
+    forkPreloads: true,
   },
   compilerOptions: {
     experimental: {
