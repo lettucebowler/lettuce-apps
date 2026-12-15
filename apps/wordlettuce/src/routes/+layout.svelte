@@ -24,7 +24,7 @@
 </svelte:head>
 
 <PageContentContainer --tile-height="2px">
-  <div class="flex h-full min-h-dvh flex-col gap-2 p-2 text-sm sm:gap-4 sm:px-4" data-sveltekit-preload-data="hover">
+  <div class="flex h-full min-h-dvh flex-col p-2 text-sm sm:px-4" data-sveltekit-preload-data="hover">
     <div class="bg-charade-950 text-charade-50 flex items-stretch justify-between rounded-lg">
       <NavBar>
         <NavLink to="/" class="hover:underline">Home</NavLink>

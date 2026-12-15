@@ -44,9 +44,9 @@
   }
 </script>
 
-<button class="flex w-full flex-col gap-2" onclick={() => shareGame()} title="Copy game result to clipboard">
-  <h2 class="text-snow-300 flex justify-between text-center text-xl font-medium">
-    <span class="text-left">#{gameNum}</span><span class="text-right">{score} pts</span>
+<button class="w-full" onclick={() => shareGame()} title="Copy game result to clipboard">
+  <h2 class="text-snow-300 mb-1 flex justify-between text-center text-xl font-medium">
+    <span class="ml-1 text-left">#{gameNum}</span><span class="mr-1 text-right">{score} pts</span>
   </h2>
   <div class="group @container relative grid grid-cols-5 gap-1">
     {#each [...Array(30).keys()] as i}
