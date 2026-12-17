@@ -1,5 +1,12 @@
 year: 2026
 movies:
+  - tmdb: 840430
+    title: The Holdovers
+    released: 2023
+    directors:
+      - Alexander Payne
+    logDate: 2026-12-15
+    rating: 4
   - tmdb: 1195803
     title: Wicker
     directors:

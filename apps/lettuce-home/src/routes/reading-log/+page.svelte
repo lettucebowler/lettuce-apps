@@ -12,12 +12,12 @@
   <meta name="description" content="Every book I've read since 2025." />
 </svelte:head>
 <main class="space-y-8">
-  <h1 class="text-3xl font-bold first-letter:capitalize">Books</h1>
+  <h1 class="mb-4 text-3xl font-bold first-letter:capitalize">Books</h1>
   {#if current.length}
     <MediaCollection>
       {#snippet header()}
         <header>
-          <h2 class="inline-block scroll-mt-4 text-2xl font-bold" id="currently-reading">Currently reading</h2>
+          <h2 class="mb-2 inline-block scroll-mt-4 text-2xl font-bold" id="currently-reading">Currently reading</h2>
           <span class="ml-1 inline-block font-medium text-charade-100">
             {current.length} book{current.length === 1 ? '' : 's'}
           </span>
@@ -32,7 +32,7 @@
     <MediaCollection>
       {#snippet header()}
         <header>
-          <h2 class="inline-block scroll-mt-4 text-2xl font-bold" id={year.toString()}>{year.toString()}</h2>
+          <h2 class="mb-2 inline-block scroll-mt-4 text-2xl font-bold" id={year.toString()}>{year.toString()}</h2>
           <span class="ml-1 inline-block font-medium text-charade-100">
             {books.length} book{books.length === 1 ? '' : 's'}
           </span>

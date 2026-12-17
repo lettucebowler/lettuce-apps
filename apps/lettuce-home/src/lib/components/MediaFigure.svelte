@@ -52,7 +52,7 @@
           {/each}
         </ul>
       {/if}
-      <div class="mt-2 flex gap-x-2" id="media-figure-{uid}-rating-bar">
+      <div class="mt-1 flex gap-x-2" id="media-figure-{uid}-rating-bar">
         {#if comment || rating}
           <div class={['group flex gap-x-2', comment && 'hover:cursor-pointer']}>
             {#if rating}

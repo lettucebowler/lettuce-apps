@@ -28,8 +28,8 @@
 <main class="@container mx-auto">
   <div class="grid gap-x-8 gap-y-12 md:grid-cols-2">
     <div id="home-left" class="@container max-w-160 space-y-8">
-      <section class=" space-y-4">
-        <h1 class="mb-8 text-3xl font-bold">Grant Montgomery</h1>
+      <section class="space-y-4">
+        <h1 class="mb-4 text-3xl font-bold">Grant Montgomery</h1>
         <p>
           Grant works as a full-stack web developer in the healthcare industry, working primarily with React and Stencil
           on the frontend, and Node or Springboot on the backend.
@@ -48,8 +48,8 @@
         </div>
       </section>
       <section id="activity-section" class="space-y-4">
-        <h2 class="text-2xl font-bold">
-          Latest posts<a href="/posts" class="ml-8 text-base font-medium text-charade-100 underline">
+        <h2 class="mb-2 text-2xl font-bold">
+          Latest posts<a href="/posts" class="ml-2 text-base font-normal text-charade-100 underline">
             View all posts →
           </a>
         </h2>
@@ -59,7 +59,7 @@
       </section>
       {#if data.activeProjects.length}
         <section id="activity-section" class="space-y-4">
-          <h2 class="text-2xl font-bold">
+          <h2 class="mb-2 text-2xl font-bold">
             Active projects <a href="/projects" class="ml-8 text-base font-medium text-charade-100 underline">
               View all projects →
             </a>
@@ -79,18 +79,18 @@
     <div id="home-right" class="@container w-full space-y-8 md:ml-auto md:max-w-120">
       {#if data.currentBooks.length}
         <section class={['space-y-4']}>
-          <h2 class="text-2xl font-bold">Currently reading</h2>
+          <h2 class="mb-2 flex align-bottom text-2xl leading-[36px] font-bold">Currently reading</h2>
           {#each data.currentBooks.slice(0, 1) as book (book.isbn)}
             <Book {...book} />
           {/each}
         </section>
       {/if}
       <section class="space-y-4">
-        <h2 class="text-2xl font-bold">Last read</h2>
+        <h2 class="mb-2 text-2xl font-bold">Last read</h2>
         <Book {...data.latestBook} />
       </section>
       <section class="space-y-4">
-        <h2 class="text-2xl font-bold">Last watched</h2>
+        <h2 class="mb-2 text-2xl font-bold">Last watched</h2>
         <Movie {...data.latestMovie} />
       </section>
     </div>

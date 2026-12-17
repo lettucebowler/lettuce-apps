@@ -13,13 +13,13 @@
     tags,
     date,
     heading = 'h3',
-    headingClassname = 'mb-1 text-xl text-swamp-green-500 underline font-medium',
+    headingClassname = 'text-xl text-swamp-green-500 hover:underline font-medium',
   }: Props = $props();
 </script>
 
 <div>
   <svelte:element this={heading} class={headingClassname}><a href="/posts/{slug}">{title}</a></svelte:element>
-  <p class="mb-1 flex max-w-120 flex-wrap items-end gap-x-2">
+  <p class="-mt-1 mb-1 flex max-w-120 flex-wrap items-end gap-x-2 font-light text-charade-200">
     <time>
       {new Date(date).toLocaleDateString('en-US', {
         month: 'long',
@@ -33,6 +33,6 @@
     {/each}
   </p>
   {#if summary}
-    <p class="text-charade-100">{summary}</p>
+    <p class="font-light text-charade-100">{summary}</p>
   {/if}
 </div>

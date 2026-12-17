@@ -10,12 +10,12 @@
   <meta name="description" content="Every movie I've watched since 2025." />
 </svelte:head>
 <main class="space-y-8">
-  <h1 class="text-3xl font-bold">Movies</h1>
+  <h1 class="mb-4 text-3xl font-bold">Movies</h1>
   {#each movieLog as { year, movies } (year)}
     <MediaCollection>
       {#snippet header()}
         <header>
-          <h2 class="inline-block scroll-mt-4 text-2xl font-bold" id={year.toString()}>{year.toString()}</h2>
+          <h2 class="mb-2 inline-block scroll-mt-4 text-2xl font-bold" id={year.toString()}>{year.toString()}</h2>
           <span class="ml-1 inline-block font-medium text-charade-100">
             {movies.length} movie{movies.length === 1 ? '' : 's'}
           </span>

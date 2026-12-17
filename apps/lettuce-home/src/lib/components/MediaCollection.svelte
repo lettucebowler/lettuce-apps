@@ -2,17 +2,14 @@
   import type { Snippet } from 'svelte';
 
   type Props = {
-    title?: Snippet;
-    subtitle?: Snippet;
     children?: Snippet;
-    heading?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
     header?: Snippet;
   };
 
   let { children, header }: Props = $props();
 </script>
 
-<div class="@container space-y-4">
+<div class="@container">
   {#if header}
     {@render header()}
   {/if}

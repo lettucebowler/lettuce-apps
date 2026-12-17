@@ -13,15 +13,14 @@
     description,
     url,
     heading = 'h3',
-    headingClassname = 'font-medium inline-block mb-2 text-xl',
+    headingClassname = 'font-medium inline-block text-xl',
   }: Props = $props();
 </script>
 
 <article>
   {#if url}
     <a href={url} class="group inline text-swamp-green-500">
-      {@render Title({ title, heading, classname: [headingClassname, 'underline'] })}
-      <!-- <ArrowSquareOutIcon class="" weight="bold" /> -->
+      {@render Title({ title, heading, classname: [headingClassname, 'hover:underline'] })}
       <span class="mb-1 icon-[heroicons--arrow-top-right-on-square-solid] inline-block size-4"></span>
     </a>
   {:else}
@@ -29,7 +28,7 @@
       {@render Title({ title, heading, classname: headingClassname })}
     </div>
   {/if}
-  <div class="space-y-1">
+  <div>
     <p class="font-light">{summary}</p>
     <dl class="flex">
       <dt>status:</dt>
