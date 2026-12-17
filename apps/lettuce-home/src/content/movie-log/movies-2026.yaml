@@ -1,5 +1,12 @@
 year: 2026
 movies:
+  - tmdb: 333348
+    title: Love the Coopers
+    released: 2015
+    directors:
+      - Jessie Nelson
+    logDate: 2026-12-16
+    rating: 3
   - tmdb: 840430
     title: The Holdovers
     released: 2023
