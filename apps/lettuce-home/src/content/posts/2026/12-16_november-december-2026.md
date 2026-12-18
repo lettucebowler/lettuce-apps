@@ -20,8 +20,8 @@ tags:
 
 <BookRoundup { start } { end } />
 
-I started reading more manga again in December. I think I'll be continuning that trend into the new year.
+My wife got me a Kindle for my birthday and I used my newfound power to read 4 books that week.
 
 <MovieRoundup { start } { end } />
 
-Resident Evil was incredible. I think you should watch it.
+Wildwood was the standout. Wicker was a disappointment. I had hoped it would be funnier.

@@ -9,8 +9,8 @@
 <main class="max-w-screen-md">
   <header>
     <h1 class="text-3xl font-bold">{data.meta.title}</h1>
-    <div class="flex flex-wrap gap-2">
-      <time class="mb-0 block font-light text-charade-100">
+    <div class="inline">
+      <time class="mb-0 inline text-sm font-light text-charade-100">
         {new Date(data.meta.date).toLocaleDateString('en-US', {
           month: 'long',
           day: 'numeric',
@@ -18,8 +18,8 @@
           timeZone: 'UTC',
         })}
       </time>
-      <nav>
-        <ul class="m-0! flex list-none gap-2 p-0!">
+      <nav class="inline">
+        <ul class="m-0! inline-flex list-none gap-2 p-0!">
           {#each data.meta.tags as tag (tag)}
             <li class="m-0! p-0!">
               <a href="/tag/{tag}" class="inline-flex text-frost-100! hover:underline">#{tag}</a>

@@ -30,6 +30,22 @@ export function getMovieLogsDesc() {
     });
 }
 
+export function getBooksByYear(year: number) {
+  return (
+    getReadingLogsDesc()
+      .filter((log) => log.year === year)
+      .at(0)?.books ?? []
+  );
+}
+
+export function getMoviesByYear(year: number) {
+  return (
+    getMovieLogsDesc()
+      .filter((log) => log.year === year)
+      .at(0)?.movies ?? []
+  );
+}
+
 export function getCurrentlyReading() {
   return currentlyReading.books;
 }

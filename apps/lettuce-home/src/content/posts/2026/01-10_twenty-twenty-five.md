@@ -1,5 +1,5 @@
 ---
-title: 'Twenty Twenty Five'
+title: 'Twenty twenty five'
 date: 2025-12-31
 summary: End of year vibe check
 published: true
@@ -9,7 +9,7 @@ tags:
 ---
 
 <script lang="ts">
-    import YearlyBarChart from '#lib/components/YearlyBarChart.svelte';
+    import MonthlyBarChart from '#lib/components/MonthlyBarChart.svelte';
     let year = 2025;
 </script>
 
@@ -18,7 +18,7 @@ The Re Zero Light novel was the book series that got be back into reading this y
 If I had to pick the top 3 movies I watched this year I would nominate Mickey 17, Sinners, and Weapsons to the podium, not sure of the order though.
 
 <div class="not-prose">
-  <YearlyBarChart {year} />
+  <MonthlyBarChart {year} />
 </div>
 
 ## Reflection

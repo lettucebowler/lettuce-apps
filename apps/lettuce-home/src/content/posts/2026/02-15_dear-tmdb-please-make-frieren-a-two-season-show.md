@@ -1,5 +1,5 @@
 ---
-title: Dear TMDB, Please Make Frieren a 2 Season Show
+title: Dear TMDB, please make Frieren a 2 season show
 date: 2026-02-15
 published: true
 tags:
