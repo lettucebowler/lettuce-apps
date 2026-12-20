@@ -112,7 +112,7 @@
   }}
 ></svelte:body>
 
-<main class="game-grid grid flex-auto grid-rows-[1fr_160px] gap-2 sm:gap-4">
+<main class="game-grid mt-2 grid flex-auto grid-rows-[1fr_160px] gap-2 sm:mt-4 sm:gap-4">
   <div class="size-container grid w-full">
     <div
       bind:this={tileGridEl}

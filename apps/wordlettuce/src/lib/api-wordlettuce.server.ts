@@ -7,6 +7,7 @@ import { PUBLIC_API_WORDLETTUCE_HOST } from '$app/env/public';
 
 function createAPIWordlettuceClient() {
   const event = getRequestEvent();
+  console.log(API_WORDLETTUCE_TOKEN);
   return ky.create({
     prefix: PUBLIC_API_WORDLETTUCE_HOST,
     fetch: event.fetch,
@@ -29,7 +30,8 @@ export async function saveGame({
     return [saveGameResponse, null];
   } catch (error) {
     if (error instanceof HTTPError) {
-      const json = await error.response.json();
+      const json = await error.data;
+      console.log(json);
       return [null, { message: json.message }];
     }
     if (error instanceof Error) {

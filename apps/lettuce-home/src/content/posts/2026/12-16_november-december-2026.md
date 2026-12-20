@@ -1,7 +1,7 @@
 ---
 title: 'November-December 2026'
-date: 2026-12-16
-published: false
+date: 2026-12-20
+published: true
 tags:
   - media-log
 ---

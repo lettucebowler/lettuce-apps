@@ -14,7 +14,7 @@ export default defineConfig({
       mode: 'off',
     },
     env: {
-      NODE_VERSION: bindings.text('24'),
+      NODE_VERSION: bindings.text('26'),
       PUBLIC_API_WORDLETTUCE_HOST: bindings.text('https://api.word.lettucebowler.net'),
       AUTH_HOST: bindings.text('https://auth.lettucebowler.net'),
       API_WORDLETTUCE_TOKEN: bindings.secret(),
