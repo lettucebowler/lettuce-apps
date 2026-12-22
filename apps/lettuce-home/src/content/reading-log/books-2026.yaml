@@ -1,5 +1,12 @@
 year: 2026
 books:
+  - isbn: 9781668221617
+    title: All These Worlds
+    authors:
+      - Dennis E. Taylor
+    published: 2017
+    logDate: 2026-12-22
+    rating: 2
   - isbn: 9780062060013
     title: The One
     authors:

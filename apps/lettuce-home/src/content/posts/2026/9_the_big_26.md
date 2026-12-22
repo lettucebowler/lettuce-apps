@@ -1,6 +1,6 @@
 ---
 title: 'The big 26'
-date: 2026-12-20
+date: 2026-12-21
 published: true
 tags:
   - vibe-check
@@ -97,7 +97,7 @@ I have a tendency to swing in and out of my hobbies and interests but my reading
     </MovieLink>
   </div>
   <p class="mt-0!">
-    I think this movie tries to make the viewer think about the concept of unconditional love but doesn't really come to a conclusion. I think that's okay and maybe even preferable. It also makes you think about how flawed everyone is when you peel off the facade that we all put up, and our hypocrasy to judge others when those flaws are revealed while continuing to hide our own. I think the ending wasn't particularly satisfying but it made me think so I liked it. You should give it a try.
+    This movie tries to make the viewer think about the concept of unconditional love but doesn't really come to a conclusion. I think that's okay and maybe even preferable. It also makes you think about how flawed we all are when you peel off the facade that we all put up, and our hypocrasy to judge others when those flaws are revealed while continuing to hide our own. I think the ending wasn't particularly satisfying but it made me think so I liked it. You should give it a try.
   </p>
 </section>
 <br clear="left">

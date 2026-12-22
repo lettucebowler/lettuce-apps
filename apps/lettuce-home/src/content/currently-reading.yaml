@@ -1,6 +1,11 @@
 books:
-  - isbn: 9781668221617
-    title: All These Worlds
+  - isbn: 9780593875469
+    title: Silver ELite
+    authors:
+      - Dani Francis
+    published: 2025
+  - isbn: 9781668221631
+    title: "Heaven's River"
     authors:
       - Dennis E. Taylor
-    published: 2017
+    published: 2021

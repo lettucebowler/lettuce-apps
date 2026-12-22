@@ -1,6 +1,6 @@
 ---
 title: 'Twenty twenty five'
-date: 2025-12-31
+date: 2026-01-02
 summary: End of year vibe check
 published: true
 tags:

@@ -7,7 +7,6 @@ import { PUBLIC_API_WORDLETTUCE_HOST } from '$app/env/public';
 
 function createAPIWordlettuceClient() {
   const event = getRequestEvent();
-  console.log(API_WORDLETTUCE_TOKEN);
   return ky.create({
     prefix: PUBLIC_API_WORDLETTUCE_HOST,
     fetch: event.fetch,
