@@ -39,7 +39,7 @@ I have a tendency to swing in and out of my hobbies and interests but my reading
 
 <section>
   <h3>Dungeon Crawler Carl</h3>
-  <div class="float-left max-w-50 mr-4 mt-2 mb-4">
+  <div class="min-[400px]:float-left max-w-50 mr-4 mt-2 mb-4">
     <BookLink isbn="9780593820247" class="mb-auto block w-full max-w-60 flex-1 @min-[18.5rem]:max-w-40 @min-[18.5rem]:flex-1">
       <BookCover isbn="9780593820247" title="Dungeon Crawler Carl"/>
     </BookLink>
@@ -52,7 +52,7 @@ I have a tendency to swing in and out of my hobbies and interests but my reading
 
 <section>
   <h3>His Dark Materials</h3>
-  <div class="float-left max-w-50 mr-4 mt-2 mb-4">
+  <div class="min-[400px]:float-left max-w-50 mr-4 mt-2 mb-4">
     <BookLink isbn="9780440418603" class="mb-auto block w-full max-w-60 flex-1 @min-[18.5rem]:max-w-40 @min-[18.5rem]:flex-1">
       <BookCover isbn="9780440418603" title="The Golden Compass"/>
     </BookLink>
@@ -65,7 +65,7 @@ I have a tendency to swing in and out of my hobbies and interests but my reading
 
 <section>
   <h3>Yesteryear</h3>
-  <div class="float-left max-w-50 mr-4 mt-2 mb-4">
+  <div class="min-[400px]:float-left max-w-50 mr-4 mt-2 mb-4">
     <BookLink isbn="9780593804216" class="mb-auto block w-full max-w-60 flex-1 @min-[18.5rem]:max-w-40 @min-[18.5rem]:flex-1">
       <BookCover isbn="9780593804216" title="Yesteryear"/>
     </BookLink>
@@ -78,7 +78,7 @@ I have a tendency to swing in and out of my hobbies and interests but my reading
 
 <section>
   <h3>Rental Family</h3>
-  <div class="float-left max-w-50 mr-4 mt-2 mb-4">
+  <div class="min-[400px]:float-left max-w-50 mr-4 mt-2 mb-4">
     <MovieLink tmdb="1208348" class="mb-auto block w-full max-w-60 flex-1 @min-[18.5rem]:max-w-40 @min-[18.5rem]:flex-1">
       <MoviePoster tmdb="1208348" title="Rental Family"/>
     </MovieLink>
@@ -91,7 +91,7 @@ I have a tendency to swing in and out of my hobbies and interests but my reading
 
 <section>
   <h3>The Drama</h3>
-  <div class="float-left max-w-50 mr-4 mt-2 mb-4">
+  <div class="min-[400px]:float-left max-w-50 mr-4 mt-2 mb-4">
     <MovieLink tmdb="1325734" class="mb-auto block w-full max-w-60 flex-1 @min-[18.5rem]:max-w-40 @min-[18.5rem]:flex-1">
       <MoviePoster tmdb="1325734" title="The Drama"/>
     </MovieLink>

@@ -10,15 +10,20 @@
     }[];
     x: Extract<keyof TData, string>;
     xAxisFormat?: (v: string) => string;
+    rotateLabels?: boolean;
     chartId: string;
   };
 
   let props: Props = $props();
 
   const defaultXAxisFormat = (v: string) => v;
+
+  let width = $state(0);
+  let isNarrow = $derived(width > 0 && width < 400);
+  let doRotateLabels = $derived(isNarrow && (props.rotateLabels ?? false));
 </script>
 
-<div class="space-y-8 rounded-lg bg-charade-950 p-4">
+<div class="-mx-4 space-y-8 rounded-lg bg-charade-950 p-2 sm:mx-0 sm:p-4" bind:clientWidth={width}>
   {#if props.title}
     <h2 class="text-center text-xl font-bold">{props.title}</h2>
   {/if}
@@ -30,9 +35,15 @@
       x={props.x}
       props={{
         xAxis: {
+          classes: {
+            tickLabel: 'font-light! sm:font-medium! stroke-transparent!',
+          },
           format: props.xAxisFormat ?? defaultXAxisFormat,
           tickLabelProps: {
-            dy: 8,
+            dy: doRotateLabels ? 4 : 8,
+            rotate: doRotateLabels ? -45 : 0,
+            textAnchor: 'end',
+            fontSize: '2',
           },
         },
         yAxis: { format: 'metric' },

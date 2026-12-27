@@ -1,13 +1,10 @@
 <script lang="ts">
   import { getBarChartData } from '#lib/chart-data.js';
   import GroupedBarChart from './GroupedBarChart.svelte';
-
   type Props = {
     year: number;
   };
-
   let { year }: Props = $props();
-
   const data = $derived(getBarChartData(year));
 </script>
 
@@ -29,4 +26,5 @@
     },
   ]}
   xAxisFormat={(v: string) => v.slice(0, 3) + '.'}
+  rotateLabels={true}
 />
