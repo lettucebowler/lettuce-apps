@@ -1,5 +1,19 @@
 year: 2026
 books:
+  - isbn: 9780593875490
+    title: Broken Dove
+    authors:
+      - Dani Francis
+    published: 2026
+    logDate: 2026-12-30
+    rating: 3
+  - isbn: 9780593875469
+    title: Silver ELite
+    authors:
+      - Dani Francis
+    published: 2025
+    logDate: 2026-12-28
+    rating: 3
   - isbn: 9781668221617
     title: All These Worlds
     authors:

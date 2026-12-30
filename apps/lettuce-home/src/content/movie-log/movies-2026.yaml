@@ -1,5 +1,12 @@
 year: 2026
 movies:
+  - tmdb: 10625
+    title: Mean Girls
+    released: 2004
+    directors:
+      - Mark Waters
+    logDate: 2026-12-25
+    rating: 3
   - tmdb: 1003596
     title: 'Avengers: Doomsday'
     released: 2026
